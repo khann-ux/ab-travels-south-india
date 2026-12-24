@@ -243,7 +243,7 @@ const BlogPost = sequelize.define('blog_posts', {
   id: { type: DataTypes.INTEGER, primaryKey: true, autoIncrement: true },
   title: { type: DataTypes.STRING(300), allowNull: false },
   slug: { type: DataTypes.STRING(350), unique: true, allowNull: false },
-  content: { type: DataTypes.TEXT('long'), allowNull: false },
+  content: { type: DataTypes.TEXT, allowNull: false },
   excerpt: { type: DataTypes.TEXT, allowNull: true },
   image_url: { type: DataTypes.STRING(500), allowNull: true },
   author_id: { type: DataTypes.INTEGER, allowNull: true },
@@ -269,7 +269,7 @@ const FAQ = sequelize.define('faqs', {
 const SiteSetting = sequelize.define('site_settings', {
   id: { type: DataTypes.INTEGER, primaryKey: true, autoIncrement: true },
   key: { type: DataTypes.STRING(100), unique: true, allowNull: false },
-  value: { type: DataTypes.TEXT('long'), allowNull: true },
+  value: { type: DataTypes.TEXT, allowNull: true },
   type: {
     type: DataTypes.ENUM('text', 'image', 'json', 'number', 'boolean'),
     defaultValue: 'text'

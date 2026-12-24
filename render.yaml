@@ -1,3 +1,9 @@
+databases:
+  - name: ab-tours-db
+    databaseName: ab_tours
+    user: ab_tours_user
+    plan: free
+
 services:
   - type: web
     name: ab-tours-and-travels
@@ -13,17 +19,9 @@ services:
         generateValue: true
       - key: JWT_EXPIRES_IN
         value: 7d
-      - key: DB_HOST
-        sync: false
-      - key: DB_PORT
-        value: "3306"
-      - key: DB_NAME
-        value: ab_tours
-      - key: DB_USER
-        sync: false
-      - key: DB_PASSWORD
-        sync: false
-      - key: DB_SSL
-        value: "true"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: ab-tours-db
+          property: connectionString
       - key: WHATSAPP_NUMBER
         value: "919008882828"
