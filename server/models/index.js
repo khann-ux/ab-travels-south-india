@@ -172,7 +172,7 @@ const Review = sequelize.define('reviews', {
   booking_id: { type: DataTypes.INTEGER, allowNull: true },
   name: { type: DataTypes.STRING(100), allowNull: false },
   rating: {
-    type: DataTypes.TINYINT,
+    type: DataTypes.SMALLINT,
     allowNull: false,
     validate: { min: 1, max: 5 }
   },
