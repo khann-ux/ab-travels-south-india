@@ -1,0 +1,11 @@
+# AB Tours And Travels
+
+node_modules/
+dist/
+build/
+.env
+*.log
+logs/
+.DS_Store
+uploads/
+database/data/

@@ -1,0 +1,72 @@
+/* ==========================================================
+   DESIGN SYSTEM VARIABLES (Luxury Blue + White + Gold)
+   ========================================================== */
+
+:root {
+  /* Colors - Royal/Luxury Blue */
+  --primary-50: #ebf0ff;
+  --primary-100: #c2d1ff;
+  --primary-200: #93aeff;
+  --primary-500: #1a3a8f;
+  --primary-600: #0f2b6e;
+  --primary-700: #0a1f52;
+  --primary-900: #050e2b;
+
+  /* Colors - Gold Accent */
+  --gold-300: #f5d77a;
+  --gold-400: #e8c547;
+  --gold-500: #d4a824;
+  --gold-600: #b8911f;
+
+  /* Neutral tones */
+  --white: #ffffff;
+  --gray-50: #f8f9fc;
+  --gray-100: #f0f2f7;
+  --gray-200: #e2e8f0;
+  --gray-600: #475569;
+  --gray-800: #1e293b;
+  --gray-900: #0f172a;
+
+  /* Status Colors */
+  --success: #10b981;
+  --warning: #f59e0b;
+  --error: #ef4444;
+  --info: #3b82f6;
+
+  /* Gradients */
+  --gradient-luxury: linear-gradient(135deg, var(--primary-700) 0%, var(--primary-900) 100%);
+  --gradient-gold: linear-gradient(135deg, var(--gold-400) 0%, var(--gold-600) 100%);
+  --gradient-white: linear-gradient(135deg, #ffffff 0%, var(--gray-50) 100%);
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.12);
+  --shadow-gold: 0 4px 20px rgba(212, 168, 36, 0.25);
+
+  /* Borders & Radius */
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+  
+  --border-light: 1px solid var(--gray-100);
+  --border-gold: 1px solid var(--gold-400);
+
+  /* Transitions */
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: all 0.15s ease;
+}

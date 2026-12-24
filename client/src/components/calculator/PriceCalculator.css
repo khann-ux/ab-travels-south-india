@@ -1,0 +1,119 @@
+.calculator-card {
+  background: var(--gradient-luxury);
+  padding: var(--space-xl);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--gold-400);
+  box-shadow: var(--shadow-lg);
+  color: var(--white);
+}
+
+.calculator-title {
+  font-size: 22px;
+  color: var(--gold-300);
+  margin-bottom: var(--space-lg);
+  text-align: center;
+}
+
+.calculator-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.calculator-form .form-label {
+  color: var(--gold-300);
+}
+
+.form-row-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+}
+
+.calculator-form .form-input {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.1);
+  color: var(--white);
+}
+
+.calculator-form .form-input option {
+  background-color: var(--primary-900);
+  color: var(--white);
+}
+
+.calculator-form .form-input:focus {
+  border-color: var(--gold-400);
+  box-shadow: 0 0 0 3px rgba(212, 168, 36, 0.25);
+}
+
+.w-full {
+  width: 100%;
+}
+
+.calc-error {
+  background-color: rgba(239, 68, 68, 0.1);
+  border: 1px solid var(--error);
+  color: #ff8b8b;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+  margin-top: var(--space-md);
+  font-size: 14px;
+}
+
+/* Results section */
+.calculator-results {
+  margin-top: var(--space-xl);
+  padding-top: var(--space-xl);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.results-header {
+  color: var(--gold-300);
+  font-size: 16px;
+  margin-bottom: var(--space-md);
+}
+
+.results-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.result-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: var(--gray-100);
+}
+
+.min-charge-tag {
+  font-size: 12px;
+  color: var(--warning);
+  background-color: rgba(245, 158, 11, 0.1);
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  display: inline-block;
+  align-self: flex-start;
+}
+
+.result-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: var(--space-md);
+  padding-top: var(--space-md);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-weight: 700;
+}
+
+.grand-total {
+  font-size: 22px;
+  color: var(--gold-400);
+}
+
+@media (max-width: 576px) {
+  .form-row-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

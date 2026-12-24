@@ -1,0 +1,62 @@
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-xl);
+}
+
+.stat-box-card {
+  background: var(--white);
+  padding: var(--space-xl);
+  border-radius: var(--radius-md);
+  border: var(--border-light);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-smooth);
+}
+
+.stat-box-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.stat-box-card h3 {
+  font-size: 14px;
+  color: var(--gray-600);
+  text-transform: uppercase;
+  margin-bottom: var(--space-sm);
+}
+
+.num-count {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--primary-700);
+}
+
+/* Admin lists table */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: var(--space-sm);
+}
+
+.admin-table th, .admin-table td {
+  padding: var(--space-md);
+  text-align: left;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.admin-table th {
+  background-color: var(--gray-50);
+  color: var(--primary-900);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+.admin-table td {
+  font-size: 14px;
+  color: var(--gray-800);
+}
+
+.admin-table tr:hover {
+  background-color: rgba(240, 242, 247, 0.5);
+}
